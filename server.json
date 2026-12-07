@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.vpnscouting/vpn-scouting",
+  "title": "VPN Scouting — VPN Prices, Renewals, 14-Eyes & Port Forwarding",
+  "description": "Weekly VPN prices, renewals, 14-Eyes & port forwarding across 27 providers. CC BY 4.0, no API key.",
+  "version": "1.0.0",
+  "websiteUrl": "https://vpnscouting.com/mcp-server",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://vpnscouting.com/mcp"
+    }
+  ]
+}
