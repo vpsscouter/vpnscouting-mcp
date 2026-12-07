@@ -1,0 +1,43 @@
+{
+  "name": "@vpnscouting/cli",
+  "version": "1.0.0",
+  "description": "Search and compare VPN prices, 2-year renewal costs, 14-Eyes jurisdiction and port forwarding from your terminal.",
+  "type": "module",
+  "license": "MIT",
+  "author": "VPN Scouting <support@techbybuild.com> (https://vpnscouting.com)",
+  "homepage": "https://vpnscouting.com/cli",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/vpsscouter/vpnscouting-mcp.git",
+    "directory": "cli"
+  },
+  "bugs": {
+    "url": "https://vpnscouting.com/contact"
+  },
+  "keywords": [
+    "cli",
+    "vpn",
+    "vpn-comparison",
+    "vpn-prices",
+    "privacy",
+    "vpnscouting"
+  ],
+  "bin": {
+    "vpnscouting-cli": "./bin/vpnscouting-cli.mjs"
+  },
+  "files": [
+    "bin",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  },
+  "dependencies": {
+    "@vpnscouting/mcp": "1.0.0"
+  }
+}

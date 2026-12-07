@@ -1,0 +1,61 @@
+{
+  "name": "@vpnscouting/mcp",
+  "version": "1.0.0",
+  "description": "Zero-dependency MCP stdio bridge and CLI for VPN Scouting — query weekly-checked VPN prices, 2-year renewal costs, 14-Eyes jurisdiction, port forwarding and provider comparisons.",
+  "type": "module",
+  "license": "MIT",
+  "author": "VPN Scouting <support@techbybuild.com> (https://vpnscouting.com)",
+  "homepage": "https://vpnscouting.com/mcp-server",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/vpsscouter/vpnscouting-mcp.git",
+    "directory": "mcp"
+  },
+  "bugs": {
+    "url": "https://vpnscouting.com/contact",
+    "email": "support@techbybuild.com"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "mcp-server",
+    "vpn",
+    "vpn-comparison",
+    "vpn-prices",
+    "privacy",
+    "14-eyes",
+    "wireguard",
+    "port-forwarding",
+    "nordvpn",
+    "expressvpn",
+    "surfshark",
+    "proton-vpn",
+    "cli",
+    "claude",
+    "chatgpt",
+    "cursor",
+    "vpnscouting"
+  ],
+  "bin": {
+    "vpnscouting-mcp": "./bin/cli.mjs",
+    "vpnscouting": "./bin/cli.mjs"
+  },
+  "exports": {
+    ".": "./src/bridge.mjs"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.mjs"
+  }
+}
