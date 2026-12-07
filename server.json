@@ -5,6 +5,13 @@
   "description": "Weekly VPN prices, renewals, 14-Eyes & port forwarding across 27 providers. CC BY 4.0, no API key.",
   "version": "1.0.0",
   "websiteUrl": "https://vpnscouting.com/mcp-server",
+  "icons": [
+    {
+      "src": "https://vpnscouting.com/logo.png",
+      "mimeType": "image/png",
+      "sizes": ["512x512"]
+    }
+  ],
   "remotes": [
     {
       "type": "streamable-http",
