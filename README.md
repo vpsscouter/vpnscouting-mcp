@@ -8,6 +8,8 @@ Zero-dependency **Model Context Protocol (MCP) stdio bridge and CLI** for **[VPN
 
 ---
 
+Browse the [VPN Scouting tools on Glama](https://glama.ai/mcp/servers/vpsscouter/vpnscouting-mcp) or explore a [price snapshot on Hugging Face](https://huggingface.co/datasets/vpsscouter/vpn-prices).
+
 ## Use as an MCP Server
 
 ### Option 1: Remote Streamable HTTP (recommended for modern clients)
