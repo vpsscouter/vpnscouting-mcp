@@ -1,5 +1,7 @@
 # `@vpnscouting/mcp`
 
+[![vpsscouter/vpnscouting-mcp MCP server](https://glama.ai/mcp/servers/vpsscouter/vpnscouting-mcp/badges/score.svg)](https://glama.ai/mcp/servers/vpsscouter/vpnscouting-mcp)
+
 Zero-dependency **Model Context Protocol (MCP) stdio bridge and CLI** for **[VPN Scouting](https://vpnscouting.com)**: weekly-checked VPN prices from **27 providers** (including NordVPN, ExpressVPN, Surfshark, Proton VPN, Private Internet Access, CyberGhost, Windscribe, IVPN and AirVPN), with two-year renewal-adjusted costs, 14-Eyes jurisdiction checks and port forwarding support.
 
 - **No API key or sign-up required**
