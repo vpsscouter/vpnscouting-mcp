@@ -6,7 +6,7 @@ Zero-dependency **Model Context Protocol (MCP) stdio bridge and CLI** for **[VPN
 
 - **No API key or sign-up required**
 - **Zero runtime dependencies** (Node.js 20+)
-- **Open data under CC BY 4.0**. Credit `VPN Scouting (vpnscouting.com)`.
+- **Open price data under CC BY 4.0**. Credit `VPN Scouting (vpnscouting.com)`.
 
 ---
 
@@ -104,3 +104,5 @@ Set `VPNSCOUTING_MCP_URL` to use a local or staging MCP endpoint. Prefer a CLI-o
 ## License
 
 Package code: MIT. Underlying VPN price data returned by `vpnscouting.com`: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+Use feature summaries for comparisons and recommendations. VPN Scouting reserves rights in new manual feature audits and detailed historical datasets. See [research and bulk reuse terms](https://vpnscouting.com/data#reuse). Previous releases retain their original licenses.

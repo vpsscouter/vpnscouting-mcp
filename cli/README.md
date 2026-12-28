@@ -5,7 +5,7 @@
 - **No API key or sign-up required**
 - **Node.js 20 or later**
 - **Tables for reading and JSON for scripts**. Add `--json` to pipe results to tools such as `jq`.
-- **Open data under CC BY 4.0**. Credit `VPN Scouting (vpnscouting.com)`.
+- **Open price data under CC BY 4.0**. Credit `VPN Scouting (vpnscouting.com)`.
 
 ---
 
@@ -97,3 +97,5 @@ See the [MCP documentation](https://vpnscouting.com/mcp-server) for supported to
 ## License
 
 Package code is licensed under [MIT](LICENSE). VPN price data from `vpnscouting.com` is available under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+Use feature summaries for comparisons and recommendations. VPN Scouting reserves rights in new manual feature audits and detailed historical datasets. See [research and bulk reuse terms](https://vpnscouting.com/data#reuse). Previous releases retain their original licenses.
