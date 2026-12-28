@@ -1,6 +1,6 @@
 {
   "name": "@vpnscouting/mcp",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Zero-dependency MCP stdio bridge and CLI for VPN Scouting — query weekly-checked VPN prices, 2-year renewal costs, 14-Eyes jurisdiction, port forwarding and provider comparisons.",
   "type": "module",
   "license": "MIT",
